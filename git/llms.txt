@@ -1,0 +1,20 @@
+# Truth Shield
+
+> A free Chrome extension that checks images for Content Credentials (C2PA), AI-generation tool metadata fingerprints, and manipulation signals — fully on-device, with no data sent externally.
+
+## What it does
+Truth Shield lets users right-click any image (or scan a whole page) to see real, checkable metadata signals: whether C2PA/Content Credentials are present, whether known AI-tool fingerprints (Midjourney, DALL-E, Stable Diffusion, Adobe Firefly, etc.) appear in metadata, and an optional on-device Gemini Nano summary of those signals.
+
+## What it explicitly does NOT do
+It does not claim to definitively prove an image is real or AI-generated. It presents informational signals only, not a verdict. It does not collect or transmit any user data.
+
+## Permissions
+activeTab, scripting, contextMenus, storage, notifications. No host permissions. Every scan is user-initiated.
+
+## Pricing
+Free tier: 5 scans/day. Pro: $4.99/mo, $29.99/yr, or $49.99 lifetime for unlimited scans. Free 30-day Pro trial available for users who leave a review.
+
+## Links
+- Chrome Web Store: https://chromewebstore.google.com/detail/apdpmpfbinegcpnmfnkcakphkkdnmffl
+- Privacy Policy: https://darkmessiah0071.github.io/truth-shield/privacy.html
+- Contact: imdarkmessiah007@gmail.com
