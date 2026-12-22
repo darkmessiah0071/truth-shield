@@ -12,7 +12,7 @@ It does not claim to definitively prove an image is real or AI-generated. It pre
 activeTab, scripting, contextMenus, storage, notifications. No host permissions. Every scan is user-initiated.
 
 ## Pricing
-Free tier: 5 scans/day. Pro: $4.99/mo, $29.99/yr, or $49.99 lifetime for unlimited scans. Free 30-day Pro trial available for users who leave a review.
+Free tier: 5 scans/day. Pro: $4.99/mo, $29.99/yr, or $49.99 lifetime for unlimited scans.
 
 ## Links
 - Chrome Web Store: https://chromewebstore.google.com/detail/apdpmpfbinegcpnmfnkcakphkkdnmffl
